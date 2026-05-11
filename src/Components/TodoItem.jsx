@@ -1,4 +1,4 @@
-import styles from "./todoItem.module.css";
+import styles from "./TodoItem.module.css";
 export default function TodoItem({ item, todos, setTodos }) {
   function handleDelete(item) {
     console.log("delete " + item);
@@ -15,8 +15,7 @@ export default function TodoItem({ item, todos, setTodos }) {
         <span>
           <button
             className={styles.deleteButton}
-            onClick={() => handleDelete(item)}
-          >
+            onClick={() => handleDelete(item)}>
             X
           </button>
         </span>
